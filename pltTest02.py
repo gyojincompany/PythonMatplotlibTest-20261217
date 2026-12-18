@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
-from PIL.ImageOps import pad
+
 
 a = np.arange(0,2,0.2)
 # [0. 0.2 0.4 0.6 0.8 1. 1.2 1.4 1.6 1.8]
